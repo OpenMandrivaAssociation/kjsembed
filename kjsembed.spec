@@ -13,6 +13,7 @@ License: LGPL v2.1
 Group: System/Libraries
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(KF5JS)
 BuildRequires: cmake(KF5I18n)
 BuildRequires: cmake(KF5Archive)
